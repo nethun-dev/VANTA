@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VANTA X1 — Beyond What's Next</title>
+    <meta
+      name="description"
+      content="Official flagship launch experience for the VANTA X1 smartphone. Machined Grade-5 titanium, 200MP sapphire camera array, VANTA V1 2nm architecture, and 6.82-inch Micro-OLED display."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div id="root">
+      <noscript>
+        <div style="padding: 48px; text-align: center; color: #e4e8ef; background: #050608;">
+          <h1>VANTA X1 — Beyond What's Next</h1>
+          <p>Please enable JavaScript in your browser to experience the interactive VANTA X1 showcase.</p>
+        </div>
+      </noscript>
+    </div>
+
+    <!-- Classic UMD browser libraries (works directly via double-click file:// without a server) -->
+    <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/three@0.147.0/build/three.min.js" crossorigin></script>
+    <script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js" crossorigin></script>
+    <script src="https://unpkg.com/gsap@3.12.5/dist/ScrollTrigger.min.js" crossorigin></script>
+
+    <!-- VANTA X1 Application Scripts (Classic Script Order, Zero ES Modules) -->
+    <script src="./js/data.js"></script>
+    <script src="./js/phone3d.js"></script>
+    <script src="./js/app.js"></script>
+  </body>
+</html>
